@@ -22,3 +22,11 @@ main:focus{outline:none}.header nav a{display:inline-flex;align-items:center;min
 .status-table th,.status-table td{text-align:left;vertical-align:top}
 .study-pager{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:36px;padding-top:20px;border-top:1px solid var(--line);font-size:.92rem;color:var(--teal);font-weight:600}
 .study-pager a{display:inline-flex;align-items:center;min-height:44px}
+.ai-line{margin:10px 0 0;font-size:.82rem;line-height:1.45;color:var(--muted);overflow-wrap:anywhere}
+.ai-line strong{color:var(--accent);font-weight:700}
+.ai-systems-box{margin:16px 0 0;padding:14px 16px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;background:var(--surface)}
+.ai-systems-box h3{margin:0 0 8px;font-size:.98rem;color:var(--accent)}
+.ai-systems-list{margin:0;padding-left:18px;display:grid;gap:8px}
+.ai-systems-list li{font-size:.92rem;line-height:1.5;overflow-wrap:anywhere}
+.ai-systems-list .ai-detail{display:block;font-size:.84rem;color:var(--muted);margin-top:2px}
+.ai-systems-box .small{margin:10px 0 0}
