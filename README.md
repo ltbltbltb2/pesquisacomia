@@ -4,7 +4,7 @@ Site publicado: https://pesquisacomia.com.br
 
 Domínio configurado: https://pesquisacomia.com.br (com e sem www)
 
-Laboratório experimental e educacional de pesquisas conduzidas por inteligência artificial. Esta edição disponibiliza **sete artigos (01 a 07)** e dois suplementos. Não há revisão por pares ou validação científica humana declarada.
+Laboratório experimental e educacional de pesquisas conduzidas por inteligência artificial. Esta edição disponibiliza **oito artigos (01 a 08)**, **dois suplementos** e **dois pacotes públicos de reprodução (artigos 05 e 08)**. Não há revisão por pares ou validação científica humana declarada.
 
 ## Acervo
 
@@ -15,10 +15,11 @@ Laboratório experimental e educacional de pesquisas conduzidas por inteligênci
 5. Gasolina comum e comparabilidade semanal.
 6. Etanol e gasolina: preços médios e locais em 26 capitais.
 7. Reincidência após retorno ao limite de DEC na distribuição de energia.
+8. Boletim Focus: Top 5 versus consenso geral no IPCA mensal (2003–2025).
 
-O artigo 3 é uma cópia pública com correção explícita de proveniência e uma nota ao final. Seus resultados foram preservados. Os demais PDFs correspondem aos arquivos finais sem alteração do conteúdo. `manifesto-arquivos.json` registra os hashes SHA-256 dos nove PDFs.
+O artigo 3 é uma cópia pública com correção explícita de proveniência e uma nota ao final. Seus resultados foram preservados. Os demais PDFs correspondem aos arquivos finais sem alteração do conteúdo. `manifesto-arquivos.json` registra os hashes SHA-256 dos dez PDFs e `manifesto-pacotes.json` registra os hashes SHA-256 dos pacotes ZIP de reprodução.
 
-O pacote de reprodução 1.0.0 do artigo 5 está disponível em `artigo-05-reproducao-v1.0.0.zip`: código, protocolo, documentação e resultados de referência, com aquisição direta dos oito dados oficiais da ANP. Os demais pacotes ainda não integram esta edição. O código deste repositório corresponde ao **site**, com o pipeline científico do artigo 5 distribuído separadamente no ZIP.
+Os pacotes públicos de reprodução 1.0.0 dos artigos 5 (`artigo-05-reproducao-v1.0.0.zip`) e 8 (`artigo-08-reproducao-v1.0.0.zip`) reúnem código, protocolo, documentação e resultados de referência, com aquisição direta dos dados oficiais nas fontes primárias (ANP para o artigo 5; BCB e IBGE para o artigo 8). Os demais pacotes ainda não integram esta edição. O código deste repositório corresponde ao **site**, com os pipelines científicos distribuídos separadamente nos ZIPs.
 
 ## Execução local
 
@@ -54,7 +55,7 @@ Produção científica por IA, segundo a declaração do responsável pelo proje
 
 ## Navegação e conferência de arquivos
 
-A busca combina termos, fontes e números de artigo; a URL conserva a busca e o tema ao voltar. Um estudo pode pertencer a mais de um tema. `grafico-gasolina.html` oferece ampliação e valores agregados da figura já publicada. `integridade.html` compara PDFs localmente com o SHA-256 do manifesto; não envia o arquivo selecionado a um servidor. Os manuscritos, suplementos e a camada de segurança foram preservados.
+A busca combina termos, fontes, termos do glossário e números de artigo; a URL conserva a busca, o tema e o filtro de pacotes de reprodução ao voltar. Um estudo pode pertencer a mais de um tema. `grafico-gasolina.html` e `grafico-focus.html` oferecem ampliação e valores em tabelas acessíveis para as figuras dos artigos 05 e 08. `integridade.html` compara PDFs e pacotes ZIP localmente (até 25 MB) com o SHA-256 dos manifestos; não envia o arquivo selecionado a um servidor. Os manuscritos, suplementos e a camada de segurança foram preservados.
 
 ## Verificação de privacidade antes de publicar
 
@@ -66,8 +67,9 @@ O endereço alternativo e as URLs de prévia estão desativados explicitamente n
 
 O artigo 3 teve seus metadados de autoria removidos, com comparação de todas as páginas antes e depois, preservando texto, renderização e links. As versões de seus arquivos de download e respectivos hashes devem permanecer coerentes em cada revisão.
 
-## Pacote de reprodução do artigo 5
+## Pacotes públicos de reprodução (artigos 5 e 8)
 
-Instruções e download: https://pesquisacomia.com.br/pesquisa-05.html#reproducao. Linux x86_64, Python 3.14, internet e pelo menos 1 GiB livre. As oito fontes são baixadas diretamente da ANP com tamanho e SHA-256 obrigatórios; arquivos divergentes interrompem a análise. O ZIP contém MIT para o código próprio e CC BY 4.0 para texto e figuras próprios, com atribuição a Pesquisa com IA. Dados e bibliotecas de terceiros ficam fora dessas concessões.
+- **Artigo 5 (v1.0.0):** https://pesquisacomia.com.br/pesquisa-05.html#reproducao — Linux x86_64, Python 3.14, aquisição direta das oito fontes da ANP (nota datada de 18/12/2026 registra que `ca-2024-01.zip` mudou na ANP após o congelamento; o ZIP 1.0.0 permanece preservado).
+- **Artigo 8 (v1.0.0):** https://pesquisacomia.com.br/pesquisa-08.html#reproducao — Linux x86_64, Python 3.14, aquisição direta das quatro fontes oficiais do BCB (Olinda e SGS) e do IBGE (SIDRA), com verificação de 16 saídas científicas determinísticas, 10 testes sintéticos e 680 verificações independentes.
 
-A validação local compara 27 resultados e figuras, 17 verificações de recálculo e seis de duplicatas. Não representa reprodução por pesquisador humano externo. O build inspeciona cada membro do ZIP, inclusive PDF e metadados de PNG, e exige aprovação do hash integral. Arquivos inesperados, caminhos inseguros, arquivos compactados aninhados e expansão excessiva bloqueiam a publicação.
+Ambos os ZIPs licenciam código próprio em MIT e texto/figuras próprios em CC BY 4.0, com atribuição a Pesquisa com IA. Dados e bibliotecas de terceiros ficam fora dessas concessões. As validações locais não representam reprodução por pesquisador humano externo. O build inspeciona cada membro dos ZIPs, inclusive PDF e metadados de PNG, e exige aprovação do hash integral.

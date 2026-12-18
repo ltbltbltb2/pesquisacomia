@@ -1,0 +1,29 @@
+{
+  "edition": "2026-12-18",
+  "scope": "2 pacotes públicos de reprodução: artigos 05, 08.",
+  "verification": "SHA-256 identifica os pacotes ZIP distribuídos; não certifica validade científica.",
+  "packages": [
+    {
+      "id": "05",
+      "version": "1.0.0",
+      "file": "artigo-05-reproducao-v1.0.0.zip",
+      "bytes": 1206144,
+      "sha256": "af9abb92f4e19ed89f64d647096e95bd6816d32ff703704529f5a1a39b3388ff",
+      "members": 61,
+      "external_raw_files": 8,
+      "raw_files_inside_zip": 0,
+      "note": "Pacote público 1.0.0 do artigo 5 (preservado byte a byte; aquisição direta da ANP; nota de 18/12/2026 sobre alteração externa em ca-2024-01.zip)."
+    },
+    {
+      "id": "08",
+      "version": "1.0.0",
+      "file": "artigo-08-reproducao-v1.0.0.zip",
+      "bytes": 1941311,
+      "sha256": "21ea9ebc5a0f55cead9a3a4a9c827c30a03e65360427e751664760e95f6c9dbc",
+      "members": 43,
+      "external_raw_files": 4,
+      "raw_files_inside_zip": 0,
+      "note": "Pacote público 1.0.0 do artigo 8 (aquisição direta do BCB e IBGE com conferência SHA-256; 16 saídas determinísticas e 680 verificações independentes)."
+    }
+  ]
+}

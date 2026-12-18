@@ -1,6 +1,6 @@
 {
-  "edition": "2026-09-11",
-  "scope": "7 artigos: 01, 02, 03, 04, 05, 06, 07.",
+  "edition": "2026-12-18",
+  "scope": "8 artigos: 01, 02, 03, 04, 05, 06, 07, 08.",
   "verification": "SHA-256 identifica os arquivos distribuídos; não certifica validade científica.",
   "files": [
     {
@@ -43,6 +43,12 @@
       "file": "artigo-07.pdf",
       "bytes": 234317,
       "sha256": "4491bbd081167e1e98f6d5b61ec51b93532c440355d2b761da169be6500233b1",
+      "note": "Cópia do arquivo final do acervo, sem alteração de conteúdo."
+    },
+    {
+      "file": "artigo-08.pdf",
+      "bytes": 1157257,
+      "sha256": "afc1892c0461ef62e0d1f3f3cfcff2c6a68242be44837b060a636cb13c2c6a2f",
       "note": "Cópia do arquivo final do acervo, sem alteração de conteúdo."
     },
     {
