@@ -59,7 +59,7 @@ test('HTML and custom 404 documents receive restrictive policies without body ch
     assert.deepEqual(Buffer.from(await response.arrayBuffer()), body);
     assert.equal(response.headers.get('ETag'), '"original"');
     const policy = response.headers.get('Content-Security-Policy');
-    for (const directive of ["default-src 'none'", "script-src 'self'", "style-src 'self'", "frame-ancestors 'none'", "form-action 'none'"]) assert.ok(policy.includes(directive));
+    for (const directive of ["default-src 'none'", "script-src 'self' https://static.cloudflareinsights.com", "connect-src 'self' https://cloudflareinsights.com", "style-src 'self'", "frame-ancestors 'none'", "form-action 'none'"]) assert.ok(policy.includes(directive));
     assert.ok(!policy.includes('unsafe-inline') && !policy.includes('unsafe-eval'));
     assert.equal(response.headers.get('Strict-Transport-Security'), 'max-age=31536000');
     assert.equal(response.headers.get('X-Content-Type-Options'), 'nosniff');
