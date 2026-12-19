@@ -1,6 +1,6 @@
 {
-  "edition": "2026-12-18",
-  "scope": "8 artigos: 01, 02, 03, 04, 05, 06, 07, 08.",
+  "edition": "2026-12-19",
+  "scope": "9 artigos: 01, 02, 03, 04, 05, 06, 07, 08, 09.",
   "verification": "SHA-256 identifica os arquivos distribuídos; não certifica validade científica.",
   "files": [
     {
@@ -50,6 +50,12 @@
       "bytes": 1205382,
       "sha256": "74f895df68b158478162b8084b3c41ffe7796b2fadb6ffcf912304e24a3fef52",
       "note": "Cópia pública: registro documental de sistemas de IA (18/12/2026), sem alteração dos resultados; original congelado preservado."
+    },
+    {
+      "file": "artigo-09.pdf",
+      "bytes": 1379576,
+      "sha256": "c19f24292df9f5bc08bf0ce657c795c85668691ce128c0ce14920b4707931801",
+      "note": "Cópia pública: registro documental de sistemas de IA (19/12/2026), sem alteração dos resultados; original congelado preservado."
     },
     {
       "file": "suplemento-01.pdf",
